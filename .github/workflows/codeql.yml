@@ -19,5 +19,5 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: go-openapi/ci-workflows/.github/workflows/codeql.yml@4631b41d3c877506f404f45c6052912b08516814 # v0.4.4
+    uses: go-openapi/ci-workflows/.github/workflows/codeql.yml@b0e4913d8bd487a22fa803e627d9a7f01199c988 # v0.4.4
     secrets: inherit
